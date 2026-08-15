@@ -4,6 +4,6 @@ import babel from '@rolldown/plugin-babel'
 
 // https://vite.dev/config/
 export default defineConfig({
-    plugins: [react()],
-    base: "/weather-app/",  
+  plugins: [react()],
+  base: "/weather-app/",  
 })
